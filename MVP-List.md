@@ -24,9 +24,12 @@ Meme-Flickr is a Flickr clone where users will be able to manage and share their
 
 ## BONUS:
 6. ## Search Photos and Users
-* Users can search for photo-tag and other users through text
-.7 ## profile
-* add profile pic to the navbar on the click it will open a drop-down menu 
+
+* Users can search for photo-tag and other users through text.
+
+7. ## profile
+
+* add profile pic to the navbar on the click it will open a drop-down menu.
 
 
 
