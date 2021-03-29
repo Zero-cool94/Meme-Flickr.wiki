@@ -1,1 +1,1 @@
-![](<iframe width="560" height="315" src='https://dbdiagram.io/embed/606251aaecb54e10c33dd73b'> </iframe>)
+![](https://github.com/Zero-cool94/Meme-Flickr/blob/master/db-schema.png)
