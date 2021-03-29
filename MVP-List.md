@@ -2,7 +2,7 @@
 
 Meme-Flickr is a Flickr clone where users will be able to manage and share their Memes-photos.
 
-1.##  Hosting on Heroku
+1. ##  Hosting on Heroku
 
 2. ## Creating User Accounts/Demo Account:
 * User Authentication
