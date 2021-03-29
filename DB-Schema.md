@@ -7,9 +7,7 @@
 | email | string | Not Null, Unique, 50 chars or less |
 | Password | string.binary | Not Null |
 
-| chef_id | integer | Foreign Key |
-| createdAt | datetime | Not Null |
-| updatedAt | datetime | Not Null |
+
 ### Model Associations:
 * Unique index on `[email]`
 * Users `one-to-many` `Reservations` association.
