@@ -20,7 +20,7 @@ Meme-Flickr is a Flickr clone where users will be able to manage and share their
 
 5. ## Likes:
 * Logged in users can like on a photo
-* likes are displayed by a counter on  photo's show page
+* likes are displayed by a counter on  the same photo
 
 ## BONUS:
 6. ## Search Photos and Users
