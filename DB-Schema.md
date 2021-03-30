@@ -51,6 +51,16 @@
 * photos `one-to-one` `Users` association.
 ***
 
+## tag
+| Attribute Name | Attribute Type | Constraints
+|---|---|---|
+| id | integer | Primary Key, Not Null |
+| tag | string | Foreign Key, Not Null |
+| photo_id | integer | Foreign Key, Not Null |
+### Model Associations:
+* tag `one-to-many` photo association.
+***
+
 
 
 
