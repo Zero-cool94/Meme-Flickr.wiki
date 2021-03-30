@@ -10,10 +10,10 @@
 
 ### Model Associations:
 * Unique index on `[email]`
-* Users `one-to-many` `Reservations` association.
-* Users `one-to-many` `Favorites` association.
-* Users `one-to-many` `Reviews` association.
-* Users `one-to-one` `Chefs` association.
+* Users `one-to-many` `photos` association.
+* Users `one-to-many` `comments` association.
+* Users `one-to-many` `likes` association.
+
 
 ***
 ## comments
@@ -25,7 +25,7 @@
 | bio | text | Nullable |
 
 ### Model Associations:
-* comments `many-to-one` `Food_Types` association.
+
 * comments `one-to-one` `Users` association.
 ***
 ## Likes
@@ -47,8 +47,8 @@
 | tag | string | Not Null, 30 chars or less |
 
 ### Model Associations:
-* comments `many-to-one` `Food_Types` association.
-* comments `one-to-one` `Users` association.
+
+* photos `one-to-one` `Users` association.
 ***
 
 
